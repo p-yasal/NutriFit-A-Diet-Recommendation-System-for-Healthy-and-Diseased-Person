@@ -1,0 +1,121 @@
+id,name,category,description,calories_influence,fat_influence,sat_fat_influence,cholesterol_influence,sodium_influence,carbs_influence,fiber_influence,sugar_influence,protein_influence
+1,Type 1 Diabetes,Metabolic,Autoimmune condition requiring insulin and careful carb monitoring,-0.1,-0.2,-0.3,-0.2,-0.2,-0.4,0.5,-0.8,0.2
+2,Type 2 Diabetes,Metabolic,Insulin resistance condition requiring blood sugar management,-0.3,-0.3,-0.4,-0.3,-0.3,-0.5,0.6,-0.9,0.2
+3,Gestational Diabetes,Metabolic,Diabetes during pregnancy requiring careful nutrition,-0.2,-0.2,-0.3,-0.2,-0.2,-0.4,0.5,-0.7,0.3
+4,Prediabetes,Metabolic,Elevated blood sugar levels not yet diabetic,-0.2,-0.2,-0.3,-0.2,-0.2,-0.3,0.5,-0.6,0.1
+5,Metabolic Syndrome,Metabolic,Cluster of conditions increasing heart disease risk,-0.3,-0.4,-0.5,-0.5,-0.4,-0.4,0.5,-0.6,0.2
+6,Obesity,Metabolic,Excess body fat affecting health,-0.5,-0.4,-0.5,-0.3,-0.3,-0.3,0.6,-0.5,0.3
+7,Morbid Obesity,Metabolic,Severe obesity with BMI over 40,-0.6,-0.5,-0.6,-0.4,-0.4,-0.4,0.7,-0.6,0.3
+8,Hyperthyroidism,Metabolic,Overactive thyroid increasing metabolism,0.3,0.1,0.0,0.0,-0.2,0.2,0.3,-0.2,0.3
+9,Hypothyroidism,Metabolic,Underactive thyroid slowing metabolism,-0.3,-0.2,-0.3,-0.2,-0.3,-0.2,0.4,-0.3,0.2
+10,Hypoglycemia,Metabolic,Low blood sugar requiring balanced meals,0.1,0.1,0.0,0.0,-0.1,0.2,0.3,-0.3,0.2
+11,Hyperglycemia,Metabolic,High blood sugar requiring restriction,-0.2,-0.2,-0.3,-0.2,-0.2,-0.4,0.5,-0.8,0.1
+12,Insulin Resistance,Metabolic,Reduced insulin sensitivity,-0.3,-0.3,-0.4,-0.3,-0.2,-0.5,0.6,-0.7,0.2
+13,Hypertension,Cardiovascular,High blood pressure requiring sodium restriction,-0.2,-0.3,-0.4,-0.5,-0.8,-0.1,0.5,-0.2,0.1
+14,Stage 1 Hypertension,Cardiovascular,Mild high blood pressure,-0.1,-0.2,-0.3,-0.4,-0.6,-0.1,0.4,-0.1,0.1
+15,Stage 2 Hypertension,Cardiovascular,Moderate to severe high blood pressure,-0.2,-0.4,-0.5,-0.6,-0.9,-0.1,0.5,-0.2,0.1
+16,Coronary Artery Disease,Cardiovascular,Narrowed heart arteries,-0.3,-0.5,-0.7,-0.8,-0.6,-0.2,0.6,-0.3,0.2
+17,Heart Failure,Cardiovascular,Heart cannot pump blood effectively,-0.2,-0.4,-0.6,-0.7,-0.8,-0.2,0.5,-0.3,0.2
+18,Congestive Heart Failure,Cardiovascular,Fluid buildup due to weak heart,-0.2,-0.4,-0.6,-0.7,-0.9,-0.2,0.5,-0.3,0.2
+19,Arrhythmia,Cardiovascular,Irregular heartbeat,-0.1,-0.3,-0.4,-0.4,-0.5,-0.1,0.4,-0.2,0.1
+20,Atrial Fibrillation,Cardiovascular,Irregular rapid heart rate,-0.1,-0.3,-0.4,-0.5,-0.6,-0.1,0.4,-0.2,0.1
+21,Atherosclerosis,Cardiovascular,Plaque buildup in arteries,-0.3,-0.6,-0.8,-0.9,-0.5,-0.2,0.7,-0.3,0.2
+22,Peripheral Artery Disease,Cardiovascular,Narrowed arteries in limbs,-0.2,-0.5,-0.7,-0.7,-0.5,-0.2,0.6,-0.3,0.2
+23,High Cholesterol,Cardiovascular,Elevated blood cholesterol levels,-0.2,-0.6,-0.8,-0.9,-0.3,-0.2,0.7,-0.2,0.1
+24,High LDL Cholesterol,Cardiovascular,Elevated bad cholesterol,-0.2,-0.7,-0.9,-0.9,-0.3,-0.2,0.7,-0.2,0.1
+25,Low HDL Cholesterol,Cardiovascular,Low good cholesterol,-0.1,-0.4,-0.6,-0.6,-0.2,-0.1,0.5,-0.2,0.2
+26,High Triglycerides,Cardiovascular,Elevated blood triglycerides,-0.3,-0.5,-0.6,-0.6,-0.3,-0.4,0.5,-0.7,0.1
+27,Stroke History,Cardiovascular,Previous stroke requiring prevention,-0.2,-0.5,-0.7,-0.7,-0.7,-0.2,0.6,-0.3,0.2
+28,Angina,Cardiovascular,Chest pain from reduced blood flow,-0.2,-0.5,-0.7,-0.7,-0.6,-0.2,0.6,-0.3,0.2
+29,Chronic Kidney Disease Stage 1,Renal,Early kidney disease with normal function,-0.1,-0.1,-0.2,-0.1,-0.4,0.0,0.3,-0.2,-0.1
+30,Chronic Kidney Disease Stage 2,Renal,Mild kidney disease,-0.1,-0.2,-0.2,-0.2,-0.5,0.0,0.3,-0.2,-0.2
+31,Chronic Kidney Disease Stage 3,Renal,Moderate kidney disease,-0.2,-0.2,-0.3,-0.2,-0.6,-0.1,0.2,-0.3,-0.3
+32,Chronic Kidney Disease Stage 4,Renal,Severe kidney disease,-0.2,-0.3,-0.3,-0.3,-0.7,-0.1,0.1,-0.3,-0.4
+33,Chronic Kidney Disease Stage 5,Renal,End-stage kidney disease,-0.3,-0.3,-0.4,-0.3,-0.8,-0.2,0.0,-0.4,-0.5
+34,Kidney Stones,Renal,Mineral deposits in kidneys,-0.1,-0.1,-0.1,-0.1,-0.5,0.0,0.3,-0.2,0.0
+35,Nephrotic Syndrome,Renal,Kidney disorder with protein loss,-0.2,-0.3,-0.4,-0.3,-0.6,-0.1,0.3,-0.3,0.0
+36,Polycystic Kidney Disease,Renal,Genetic kidney cyst disorder,-0.2,-0.2,-0.3,-0.2,-0.6,-0.1,0.3,-0.2,-0.2
+37,Acute Kidney Injury,Renal,Sudden kidney function loss,-0.2,-0.2,-0.3,-0.2,-0.7,-0.1,0.2,-0.3,-0.3
+38,Dialysis Patient,Renal,Requires dialysis treatment,-0.2,-0.3,-0.4,-0.3,-0.8,-0.2,0.0,-0.4,-0.4
+39,Fatty Liver Disease,Hepatic,Fat accumulation in liver,-0.3,-0.5,-0.6,-0.5,-0.3,-0.3,0.5,-0.5,0.2
+40,NAFLD,Hepatic,Non-alcoholic fatty liver disease,-0.3,-0.5,-0.6,-0.5,-0.3,-0.3,0.6,-0.6,0.2
+41,NASH,Hepatic,Non-alcoholic steatohepatitis,-0.3,-0.6,-0.7,-0.5,-0.4,-0.3,0.6,-0.6,0.2
+42,Cirrhosis,Hepatic,Severe liver scarring,-0.2,-0.4,-0.5,-0.4,-0.7,-0.2,0.4,-0.4,-0.1
+43,Hepatitis B,Hepatic,Viral liver infection,-0.1,-0.3,-0.4,-0.3,-0.4,-0.1,0.4,-0.3,0.1
+44,Hepatitis C,Hepatic,Viral liver infection,-0.1,-0.3,-0.4,-0.3,-0.4,-0.1,0.4,-0.3,0.1
+45,Liver Failure,Hepatic,Severe liver dysfunction,-0.2,-0.4,-0.5,-0.4,-0.7,-0.2,0.3,-0.4,-0.2
+46,GERD,Gastrointestinal,Gastroesophageal reflux disease,-0.2,-0.4,-0.5,-0.1,-0.3,-0.2,0.3,-0.3,0.0
+47,Acid Reflux,Gastrointestinal,Stomach acid flowing back,-0.2,-0.4,-0.5,-0.1,-0.3,-0.2,0.3,-0.3,0.0
+48,Peptic Ulcer,Gastrointestinal,Stomach or intestinal ulcer,-0.1,-0.3,-0.4,-0.1,-0.3,-0.1,0.3,-0.2,0.1
+49,Gastritis,Gastrointestinal,Stomach lining inflammation,-0.1,-0.3,-0.4,-0.1,-0.3,-0.1,0.3,-0.2,0.0
+50,Crohn's Disease,Gastrointestinal,Inflammatory bowel disease,-0.1,-0.2,-0.3,0.0,-0.3,-0.2,0.2,-0.3,0.3
+51,Ulcerative Colitis,Gastrointestinal,Colon inflammation,-0.1,-0.2,-0.3,0.0,-0.3,-0.2,0.1,-0.3,0.3
+52,Irritable Bowel Syndrome,Gastrointestinal,Functional bowel disorder,-0.1,-0.2,-0.3,0.0,-0.2,-0.2,0.4,-0.3,0.1
+53,Celiac Disease,Gastrointestinal,Gluten intolerance autoimmune,0.0,-0.1,-0.2,0.0,-0.2,-0.2,0.4,-0.2,0.2
+54,Diverticulitis,Gastrointestinal,Inflamed intestinal pouches,-0.1,-0.2,-0.3,0.0,-0.3,-0.1,0.6,-0.2,0.1
+55,Constipation,Gastrointestinal,Infrequent bowel movements,0.0,0.0,-0.1,0.0,-0.1,0.1,0.8,-0.1,0.0
+56,Pancreatitis,Gastrointestinal,Pancreas inflammation,-0.2,-0.6,-0.7,-0.3,-0.3,-0.2,0.3,-0.4,0.1
+57,Chronic Pancreatitis,Gastrointestinal,Long-term pancreas inflammation,-0.2,-0.7,-0.8,-0.3,-0.3,-0.2,0.3,-0.4,0.1
+58,Gallstones,Gastrointestinal,Hardened deposits in gallbladder,-0.2,-0.6,-0.7,-0.5,-0.2,-0.1,0.4,-0.2,0.1
+59,Asthma,Respiratory,Chronic airway inflammation,-0.1,-0.2,-0.3,0.0,-0.4,-0.1,0.4,-0.2,0.1
+60,COPD,Respiratory,Chronic obstructive pulmonary disease,0.1,-0.2,-0.3,0.0,-0.4,0.0,0.4,-0.2,0.3
+61,Emphysema,Respiratory,Lung air sac damage,0.1,-0.2,-0.3,0.0,-0.4,0.0,0.4,-0.2,0.3
+62,Chronic Bronchitis,Respiratory,Long-term bronchial inflammation,0.0,-0.2,-0.3,0.0,-0.4,-0.1,0.4,-0.2,0.2
+63,Pulmonary Fibrosis,Respiratory,Lung tissue scarring,0.1,-0.2,-0.3,0.0,-0.4,0.0,0.4,-0.2,0.3
+64,Sleep Apnea,Respiratory,Breathing interruption during sleep,-0.3,-0.3,-0.4,-0.2,-0.3,-0.2,0.4,-0.3,0.1
+65,Rheumatoid Arthritis,Autoimmune,Joint inflammation autoimmune,-0.1,-0.3,-0.4,-0.2,-0.4,-0.1,0.5,-0.3,0.2
+66,Lupus,Autoimmune,Systemic autoimmune disease,-0.1,-0.3,-0.4,-0.3,-0.5,-0.1,0.5,-0.3,0.2
+67,Multiple Sclerosis,Autoimmune,Nerve covering damage,-0.1,-0.3,-0.4,-0.1,-0.4,-0.1,0.5,-0.3,0.2
+68,Psoriasis,Autoimmune,Skin cell overproduction,-0.1,-0.3,-0.4,-0.2,-0.3,-0.1,0.5,-0.4,0.1
+69,Psoriatic Arthritis,Autoimmune,Psoriasis with joint inflammation,-0.1,-0.3,-0.4,-0.2,-0.4,-0.1,0.5,-0.3,0.2
+70,Sjogren's Syndrome,Autoimmune,Moisture-producing gland damage,-0.1,-0.2,-0.3,-0.1,-0.3,-0.1,0.4,-0.2,0.1
+71,Hashimoto's Thyroiditis,Autoimmune,Autoimmune thyroid destruction,-0.2,-0.2,-0.3,-0.2,-0.4,-0.2,0.4,-0.3,0.2
+72,Graves' Disease,Autoimmune,Autoimmune hyperthyroidism,0.2,0.0,-0.1,0.0,-0.3,0.1,0.3,-0.2,0.2
+73,Osteoporosis,Musculoskeletal,Weakened bones,0.0,-0.1,-0.2,0.0,-0.3,0.0,0.3,-0.2,0.4
+74,Osteopenia,Musculoskeletal,Low bone density,0.0,-0.1,-0.2,0.0,-0.3,0.0,0.3,-0.2,0.3
+75,Osteoarthritis,Musculoskeletal,Joint cartilage breakdown,-0.2,-0.3,-0.4,-0.2,-0.3,-0.1,0.4,-0.3,0.2
+76,Gout,Musculoskeletal,Uric acid crystal joint deposits,-0.2,-0.3,-0.4,-0.2,-0.4,-0.2,0.4,-0.5,0.0
+77,Fibromyalgia,Musculoskeletal,Widespread muscle pain,-0.1,-0.2,-0.3,-0.1,-0.3,-0.1,0.4,-0.3,0.2
+78,Sarcopenia,Musculoskeletal,Age-related muscle loss,0.2,0.1,0.0,0.0,-0.2,0.1,0.3,-0.2,0.6
+79,Anemia,Hematological,Low red blood cell count,0.1,0.0,0.0,0.0,-0.2,0.1,0.3,-0.1,0.4
+80,Iron Deficiency Anemia,Hematological,Anemia from iron deficiency,0.1,0.0,0.0,0.0,-0.2,0.1,0.3,-0.1,0.4
+81,Vitamin B12 Deficiency,Hematological,Low vitamin B12 levels,0.1,0.0,0.0,0.0,-0.2,0.1,0.3,-0.1,0.3
+82,Folate Deficiency,Hematological,Low folate levels,0.1,0.0,0.0,0.0,-0.2,0.1,0.4,-0.1,0.2
+83,Hemochromatosis,Hematological,Iron overload disorder,-0.1,-0.2,-0.2,-0.1,-0.3,-0.1,0.3,-0.2,0.0
+84,Depression,Mental Health,Persistent low mood,-0.1,-0.2,-0.3,-0.1,-0.3,-0.1,0.4,-0.4,0.2
+85,Anxiety Disorder,Mental Health,Excessive worry and fear,-0.1,-0.2,-0.3,-0.1,-0.3,-0.1,0.4,-0.4,0.1
+86,Bipolar Disorder,Mental Health,Mood swing disorder,-0.1,-0.2,-0.3,-0.1,-0.3,-0.2,0.4,-0.4,0.2
+87,ADHD,Mental Health,Attention deficit hyperactivity,-0.1,-0.2,-0.3,-0.1,-0.3,-0.2,0.4,-0.5,0.2
+88,Eating Disorder Recovery,Mental Health,Recovering from eating disorder,0.0,0.0,0.0,0.0,-0.2,0.0,0.3,-0.2,0.2
+89,Breast Cancer Survivor,Oncology,Post breast cancer treatment,-0.2,-0.4,-0.5,-0.3,-0.3,-0.2,0.6,-0.4,0.2
+90,Colon Cancer Survivor,Oncology,Post colon cancer treatment,-0.1,-0.3,-0.4,-0.2,-0.3,-0.1,0.7,-0.3,0.2
+91,Prostate Cancer Survivor,Oncology,Post prostate cancer treatment,-0.2,-0.4,-0.5,-0.3,-0.3,-0.2,0.6,-0.3,0.2
+92,Cancer Cachexia,Oncology,Cancer-related weight loss,0.4,0.2,0.1,0.0,-0.3,0.3,0.3,-0.1,0.5
+93,Chemotherapy Patient,Oncology,Undergoing chemotherapy,0.2,0.1,0.0,0.0,-0.3,0.1,0.3,-0.2,0.4
+94,Radiation Therapy Patient,Oncology,Undergoing radiation treatment,0.1,0.0,0.0,0.0,-0.3,0.1,0.3,-0.2,0.3
+95,Lactose Intolerance,Food Sensitivity,Cannot digest lactose,0.0,-0.1,-0.2,0.0,-0.2,0.0,0.3,-0.2,0.1
+96,Gluten Sensitivity,Food Sensitivity,Non-celiac gluten sensitivity,0.0,-0.1,-0.2,0.0,-0.2,-0.1,0.4,-0.2,0.1
+97,Food Allergies Multiple,Food Sensitivity,Multiple food allergies,0.0,-0.1,-0.2,0.0,-0.2,-0.1,0.3,-0.2,0.1
+98,Histamine Intolerance,Food Sensitivity,Cannot process histamine,0.0,-0.2,-0.3,0.0,-0.3,-0.1,0.3,-0.2,0.1
+99,FODMAP Sensitivity,Food Sensitivity,Fermentable carb sensitivity,-0.1,-0.1,-0.2,0.0,-0.2,-0.3,0.2,-0.3,0.1
+100,Fructose Malabsorption,Food Sensitivity,Cannot absorb fructose well,-0.1,-0.1,-0.2,0.0,-0.2,-0.2,0.3,-0.6,0.1
+101,Pregnancy,Life Stage,Pregnant requiring extra nutrition,0.2,0.1,0.0,-0.2,-0.3,0.1,0.5,-0.3,0.3
+102,Breastfeeding,Life Stage,Lactating mother,0.3,0.1,0.0,-0.1,-0.3,0.2,0.4,-0.3,0.3
+103,Menopause,Life Stage,Post-reproductive hormonal changes,-0.1,-0.2,-0.3,-0.3,-0.4,-0.1,0.4,-0.3,0.2
+104,Elderly Nutrition,Life Stage,Age 65+ nutritional needs,0.0,0.0,-0.1,-0.2,-0.4,0.0,0.4,-0.2,0.3
+105,Adolescent Growth,Life Stage,Teenage growth requirements,0.2,0.1,0.0,0.0,-0.2,0.1,0.3,-0.3,0.3
+106,Underweight,Nutritional,BMI below 18.5,0.4,0.2,0.1,0.0,-0.2,0.3,0.2,-0.1,0.4
+107,Malnutrition,Nutritional,Nutrient deficiency,0.4,0.2,0.1,0.0,-0.2,0.3,0.3,-0.1,0.5
+108,Protein Deficiency,Nutritional,Inadequate protein intake,0.2,0.1,0.0,0.0,-0.2,0.1,0.2,-0.1,0.7
+109,Vitamin D Deficiency,Nutritional,Low vitamin D levels,0.0,0.0,0.0,0.0,-0.2,0.0,0.3,-0.1,0.2
+110,Calcium Deficiency,Nutritional,Low calcium levels,0.0,0.0,0.0,0.0,-0.2,0.0,0.3,-0.1,0.2
+111,Magnesium Deficiency,Nutritional,Low magnesium levels,0.0,0.0,0.0,0.0,-0.2,0.0,0.4,-0.2,0.2
+112,Zinc Deficiency,Nutritional,Low zinc levels,0.0,0.0,0.0,0.0,-0.2,0.0,0.3,-0.1,0.3
+113,Hyperuricemia,Metabolic,High uric acid levels,-0.2,-0.3,-0.4,-0.2,-0.4,-0.2,0.4,-0.5,0.0
+114,Wilson's Disease,Metabolic,Copper accumulation disorder,-0.1,-0.2,-0.3,-0.1,-0.3,-0.1,0.3,-0.2,0.1
+115,Porphyria,Metabolic,Heme production disorder,-0.1,-0.2,-0.3,-0.1,-0.3,-0.2,0.3,-0.3,0.1
+116,Phenylketonuria,Metabolic,Cannot process phenylalanine,-0.1,-0.1,-0.2,0.0,-0.2,-0.1,0.3,-0.2,-0.3
+117,Glycogen Storage Disease,Metabolic,Glycogen metabolism disorder,0.1,-0.1,-0.2,0.0,-0.2,0.2,0.3,-0.3,0.2
+118,Addison's Disease,Endocrine,Adrenal insufficiency,0.1,0.0,0.0,0.0,-0.1,0.1,0.3,-0.2,0.2
+119,Cushing's Syndrome,Endocrine,Excess cortisol,-0.3,-0.3,-0.4,-0.3,-0.5,-0.3,0.4,-0.4,0.2
+120,PCOS,Endocrine,Polycystic ovary syndrome,-0.3,-0.3,-0.4,-0.3,-0.3,-0.4,0.5,-0.6,0.2
